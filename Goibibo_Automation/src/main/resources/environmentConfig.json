@@ -1,0 +1,29 @@
+{
+	"defaultEnv" : "QA",
+	
+	"environment" :
+	{
+		
+		"QA" : {
+			
+			"browserName" : "chrome",
+			"baseUrl" : "https://goibibo.com/"
+			
+		},
+		
+		"Stage" : {
+			
+			"browserName" : "chrome",
+			"baseUrl" : "https://goibibo.com/"
+			
+		},
+		
+		"Prod" : {
+			
+			"browserName" : "chrome",
+			"baseUrl" : "https://goibibo.com/"
+		}
+		
+	}
+	
+}
