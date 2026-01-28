@@ -165,10 +165,16 @@ public class HomePage {
 		   e.printStackTrace();
 		}
 	}
+	
+	public void testMethodOnFromCity()
+	{
+		System.out.println("Hello");
+	}
 	public void clickOnFromCity()
 	{
 		try
 		{
+			
 			System.out.println("clicking on from city");
 		    wait.until(ExpectedConditions.elementToBeClickable(fromCity)).click();
 		    System.out.println("clicked on from city");
